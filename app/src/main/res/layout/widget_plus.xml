@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.2: the + widget: the List mark with a round +, on the widgets' own tile. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="4dp">
+    <FrameLayout android:id="@+id/tile" android:layout_width="72dp" android:layout_height="72dp" android:layout_gravity="center"
+        android:background="@drawable/widget_bg">
+        <ImageView android:id="@+id/plus" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="center"
+            android:src="@drawable/w_add" android:contentDescription="@string/new_task" />
+    </FrameLayout>
+</FrameLayout>

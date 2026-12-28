@@ -1,0 +1,107 @@
+/* Obsidian's variables in Praxis's own colours (BRAND.md), light and dark, for Praxis's styles
+   outside Obsidian. The app's screens use the same ones: res/values/colors.xml. */
+:root {
+  --font-interface: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-text: var(--font-interface);
+  --font-monospace: ui-monospace, "Roboto Mono", monospace;
+  --font-ui-smaller: 13px; --font-ui-small: 15px; --font-ui-medium: 16px; --font-ui-large: 20px;
+  --font-normal: 400; --font-medium: 500; --font-semibold: 600; --font-bold: 700;
+  --size-2-1: 2px; --size-2-2: 4px; --size-2-3: 6px;
+  --size-4-1: 4px; --size-4-2: 8px; --size-4-3: 12px; --size-4-4: 16px; --size-4-5: 20px; --size-4-6: 24px; --size-4-8: 32px;
+  --radius-s: 8px; --radius-m: 12px; --radius-l: 20px; --radius-xl: 24px;
+  --icon-s: 16px; --icon-xs: 14px; --icon-size: 18px;
+  --color-red: #d92d3f; --color-orange: #dd6b00; --color-yellow: #c99700; --color-green: #08a045;
+  --color-cyan: #00a5a2; --color-blue: #086ddd; --color-purple: #7852ee; --color-pink: #d53984;
+  --interactive-accent: #b5562f; --interactive-accent-hover: #9f4a27; --text-on-accent: #fff;
+  --background-primary: #ffffff; --background-secondary: #f7f6f3; --background-primary-alt: #f7f6f3;
+  --background-modifier-border: #e0dcd4; --background-modifier-border-hover: #cfcac0; --background-modifier-hover: rgba(60,45,20,0.06);
+  --background-modifier-active-hover: rgba(181,86,47,0.13); --background-modifier-form-field: #f4f2ed;
+  --text-normal: #1f1e1c; --text-muted: #62605b; --text-faint: #8b8882; --text-accent: #a34a26; --text-error: #c0283a; --text-warning: #a35200;
+  --shadow-s: 0 1px 2px rgba(0,0,0,0.08); --shadow-l: 0 8px 32px rgba(0,0,0,0.18);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-red: #ff7a85; --color-orange: #f59a4a; --color-yellow: #e6be4a; --color-green: #5ecb86; --color-blue: #7db0f5; --color-purple: #b09bfa;
+    --interactive-accent: #e08a62; --interactive-accent-hover: #ea9d79; --text-on-accent: #1b1b1b;
+    --background-primary: #2a2927; --background-secondary: #1f1e1d; --background-primary-alt: #1f1e1d;
+    --background-modifier-border: #45433f; --background-modifier-border-hover: #5a5752; --background-modifier-hover: rgba(255,250,240,0.07);
+    --background-modifier-active-hover: rgba(224,138,98,0.2); --background-modifier-form-field: #1b1a19;
+    --text-normal: #e5e3df; --text-muted: #aaa7a1; --text-faint: #7f7c77; --text-accent: #eb9d79; --text-error: #ff8590; --text-warning: #f0a64a;
+    --shadow-l: 0 8px 32px rgba(0,0,0,0.5);
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: transparent; font-family: var(--font-interface); color: var(--text-normal); }
+/* 0.1.2: a card in the middle of the space above the keyboard (the app shrinks the page as the
+   keyboard opens). Taller than the space, it scrolls inside, with the buttons always in view. */
+body { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 14px; }
+.scrim { position: fixed; inset: 0; }
+.sheet { position: relative; flex: 0 1 auto; display: flex; width: 100%; max-width: 560px; max-height: 100%; background: var(--background-primary); border-radius: var(--radius-l); box-shadow: var(--shadow-l); overflow: hidden; }
+#content.praxis-quick-add { flex: 1 1 auto; min-width: 0; width: 100%; padding: 16px 16px 0; margin: 0; overflow-y: auto; }
+[hidden] { display: none !important; }
+
+/* What Obsidian gives every button and box. */
+button { font: inherit; font-size: var(--font-ui-small); color: var(--text-normal); border: none; background: var(--background-modifier-form-field); border-radius: var(--radius-m); min-height: 44px; padding: 0 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+button.mod-cta { background: var(--interactive-accent); color: var(--text-on-accent); font-weight: 600; }
+.clickable-icon { background: none; padding: 0; min-height: 0; color: var(--text-muted); }
+.svg-icon { width: 18px; height: 18px; flex: none; }
+input, textarea { font: inherit; font-size: 16px; color: var(--text-normal); background: var(--background-modifier-form-field); border: 1px solid transparent; border-radius: var(--radius-m); padding: 10px 12px; width: 100%; outline: none; }
+input:focus, textarea:focus { border-color: var(--interactive-accent); }
+dl, dd, dt { margin: 0; }
+
+/* The window's parts, for a phone. The raw line is for the desktop. */
+#content .praxis-quick-head { display: none; }
+#content .praxis-raw { display: none; }
+#content .praxis-quick-icon { display: none; }
+#content .praxis-quick-hints { display: none; }
+#content .praxis-quick-box { display: block; position: relative; padding: 0; margin: 0; border: none; background: none; box-shadow: none; }
+#content textarea.praxis-quick-input { display: block; font-size: 17px; line-height: 1.4; min-height: 48px; padding: 11px 13px; border: 1px solid transparent; border-radius: var(--radius-m); background: var(--background-modifier-form-field); resize: none; overflow: hidden; }
+#content textarea.praxis-quick-input:focus { border-color: var(--interactive-accent); box-shadow: none; }
+#content .praxis-quick-preview { margin: 8px 0 0; padding: 0; border: none; background: none; }
+#content .praxis-quick-detail { display: grid; grid-template-columns: 82px minmax(0, 1fr) auto; align-items: center; min-height: 44px; border: none; padding: 0; font-size: 15px; }
+#content .praxis-quick-detail dt { color: var(--text-muted); font-size: 14px; }
+#content .praxis-quick-detail dd { min-width: 0; overflow-wrap: anywhere; }
+#content .praxis-quick-detail dd > span:last-child { white-space: normal; overflow: visible; }
+/* Being changed: the name and × on one line, the box, choices and picker full width under them. */
+#content .praxis-quick-detail.is-editing { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 8px; }
+#content .praxis-quick-detail.is-editing dt { grid-area: 1 / 1; padding: 0; }
+#content .praxis-quick-detail.is-editing .praxis-quick-clear { grid-area: 1 / 2; margin-top: 0; }
+#content .praxis-quick-detail.is-editing dd { grid-area: 2 / 1 / 3 / 3; margin: 0; padding: 0; white-space: normal; overflow: visible; }
+#content .praxis-quick-detail.is-editing input { background: var(--background-primary); }
+#content .praxis-quick-field-preview { padding-top: 6px; }
+#content button.praxis-quick-clear { width: 44px; height: 44px; margin-right: -12px; }
+#content .praxis-quick-field-box { display: flex; }
+#content .praxis-quick-field-box .praxis-field-picker { width: 42px; height: 42px; }
+#content .praxis-quick-add-fields { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+#content button.praxis-quick-add-field { min-height: 40px; padding: 0 13px 0 10px; gap: 5px; border: none; border-radius: 20px; background: var(--background-modifier-form-field); color: var(--text-muted); font-size: 14px; }
+#content .praxis-quick-add-icon { display: inline-flex; }
+#content .praxis-quick-notes { margin: 12px 0 4px; }
+#content .praxis-field-label { display: block; font-size: 14px; color: var(--text-muted); margin-bottom: 6px; }
+#content textarea.praxis-quick-note { display: block; min-height: 68px; resize: none; }
+#content .praxis-quick-foot { display: flex; align-items: center; gap: 8px; margin: 8px -16px 0; padding: 10px 16px 14px; border: none; background: var(--background-primary); }
+#content .praxis-quick-foot::before { content: "Goes into today's daily note"; flex: 1; font-size: 13px; line-height: 1.35; color: var(--text-muted); }
+#content .praxis-quick-foot button { min-height: 46px; height: 46px; }
+#content .praxis-quick-foot button:not(.mod-cta) { background: none; box-shadow: none; color: var(--text-muted); }
+.message { color: var(--text-error); font-size: 14px; }
+.message:not(:empty) { padding: 8px 0 0; }
+
+/* Ready-made reminders. */
+.choices { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.choice { background: var(--background-primary); min-height: 40px; white-space: nowrap; padding: 0 12px; gap: 7px; font-size: 14px; border-radius: 20px; }
+.choice .w { color: var(--text-muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.choice .w:empty { display: none; }
+.choice[aria-pressed="true"] { background: var(--background-modifier-active-hover); color: var(--text-accent); font-weight: 600; }
+.choice[aria-pressed="true"] .w { color: inherit; }
+
+/* Praxis's hint, "+" list and strip, sized for a phone. */
+.praxis-assist-hint { margin-top: 8px; }
+.praxis-assist-list { left: 0; right: 0; background: var(--background-primary); }
+#content .praxis-assist-list:not(.is-hidden) { position: static; margin-top: 8px; box-shadow: none; background: var(--background-modifier-form-field); border: none; }
+.praxis-assist-item { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 10px; }
+.praxis-assist-item > * { flex: none; }
+.praxis-assist-item > :last-child { flex: 1; min-width: 0; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.praxis-guide-input { height: 44px; padding: 0 10px; }
+.praxis-picker-time-name, .praxis-remind-label { white-space: nowrap; }
+#content .praxis-picker-time-label { display: flex; align-items: center; gap: 10px; }

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.0: low priority, rising bars as in Praxis. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="12.5dp" android:height="12dp" android:viewportWidth="12.5" android:viewportHeight="12">
+    <path android:fillColor="@color/priorityLow" android:fillAlpha="1" android:pathData="M0.25,7h3v5h-3z" />
+    <path android:fillColor="@color/priorityLow" android:fillAlpha="0.28" android:pathData="M4.75,4h3v8h-3z" />
+    <path android:fillColor="@color/priorityLow" android:fillAlpha="0.28" android:pathData="M9.25,0h3v12h-3z" />
+</vector>

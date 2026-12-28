@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Praxis</string>
+    <string name="new_task">New task</string>
+    <string name="widget_description">Add a task to Praxis</string>
+    <string name="list_name">Praxis list</string>
+    <string name="list_description">Tasks from a Praxis query</string>
+</resources>

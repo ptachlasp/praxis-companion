@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0.2.0: the app's screens in Praxis's colours (BRAND.md), as web/quickadd.css: the page (bg) and
+         the panels and sheets on it (card), clearly apart in tone, so no borders. -->
+    <color name="accent">#B5562F</color>
+    <color name="accentText">#A34A26</color>
+    <color name="onAccent">#FFFFFF</color>
+    <color name="bg">#E8E4DB</color>
+    <color name="card">#FFFFFF</color>
+    <color name="option">#F4F2ED</color>
+    <color name="row">#0D3C2D14</color>
+    <color name="ripple">#1F3C2D14</color>
+    <color name="text">#1F1E1C</color>
+    <color name="muted">#5D5B56</color>
+    <color name="faint">#8B8882</color>
+    <color name="border">#E0DCD4</color>
+    <color name="okText">#1E7B3C</color>
+    <color name="warnText">#A04400</color>
+    <color name="wTintMask">#1FFFFFFF</color>
+    <color name="wLate">#B5202F</color>
+    <color name="priorityHigh">#D92D3F</color>
+    <color name="priorityMedium">#DD6B00</color>
+    <color name="priorityLow">#5B87B8</color>
+    <!-- 0.1.2: the widgets. Praxis's own colours here; the phone's own colours from Android 12 (values-v31). -->
+    <color name="wBg">#FFFFFF</color>
+    <color name="wBorder">#E7E4DE</color>
+    <color name="wText">#1F1E1C</color>
+    <color name="wMuted">#62605B</color>
+    <color name="wFaint">#8B8882</color>
+    <color name="wAccent">#B5562F</color>
+    <color name="wOnAccent">#FFFFFF</color>
+    <color name="wMark1">#B5562F</color>
+    <color name="wMark2">#1F1E1C</color>
+    <color name="wMark3">#8B8882</color>
+</resources>

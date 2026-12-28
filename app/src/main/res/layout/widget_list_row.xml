@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.0: a task, on a tint of its project's colour: a ring to tick it, its title, and below that
+     its project's name, priority and when it is. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingBottom="4dp">
+    <ImageView android:id="@+id/rowTint" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/w_row" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:minHeight="48dp" android:paddingEnd="12dp">
+        <ImageView android:id="@+id/rowTick" android:layout_width="44dp" android:layout_height="48dp" android:padding="13dp"
+            android:src="@drawable/w_ring" android:contentDescription="Done" />
+        <LinearLayout android:id="@+id/rowText" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:paddingTop="7dp" android:paddingBottom="7dp">
+            <TextView android:id="@+id/rowTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textSize="14sp" android:textColor="@color/wText" android:fontFamily="sans-serif-medium" android:maxLines="2" android:ellipsize="end" />
+            <LinearLayout android:id="@+id/rowMetaLine" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="1dp">
+                <TextView android:id="@+id/rowProject" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:textSize="12sp" android:textColor="@color/wMuted" android:maxLines="1" android:ellipsize="end" />
+                <ImageView android:id="@+id/rowPriority" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp" android:visibility="gone" />
+                <TextView android:id="@+id/rowMeta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp" android:textSize="12sp" android:textColor="@color/wMuted" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

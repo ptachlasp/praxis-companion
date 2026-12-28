@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.2: the widgets take the phone's own colours (from the wallpaper) on Android 12 and later.
+     The mark goes one tone, as Android's themed icons do. -->
+<resources>
+    <color name="wBg">@android:color/system_neutral1_50</color>
+    <color name="wBorder">@android:color/system_neutral2_100</color>
+    <color name="wText">@android:color/system_neutral1_900</color>
+    <color name="wMuted">@android:color/system_neutral2_700</color>
+    <color name="wFaint">@android:color/system_neutral2_500</color>
+    <color name="wAccent">@android:color/system_accent1_600</color>
+    <color name="wOnAccent">@android:color/system_accent1_0</color>
+    <color name="wMark1">@android:color/system_accent1_600</color>
+    <color name="wMark2">@android:color/system_accent1_600</color>
+    <color name="wMark3">@android:color/system_accent1_300</color>
+</resources>

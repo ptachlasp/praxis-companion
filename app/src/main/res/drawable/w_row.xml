@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.2.0: a widget row's surface. The app gives the colour
+     (a colour filter, which keeps this see-through amount, light or dark). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="12dp" />
+    <solid android:color="@color/wTintMask" />
+</shape>

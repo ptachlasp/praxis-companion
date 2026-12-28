@@ -1,0 +1,9 @@
+build/
+app/build/
+.gradle/
+.kotlin/
+local.properties
+web/shot-*.png
+# The signing key and its passwords are never published.
+app/signing.properties
+app/sideload.keystore

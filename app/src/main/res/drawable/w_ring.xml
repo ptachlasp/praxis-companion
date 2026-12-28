@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.2: a list row's checkbox, a ring as on the mock-ups. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="18dp" android:height="18dp" android:viewportWidth="18" android:viewportHeight="18">
+    <path android:fillColor="#00000000" android:strokeColor="@color/wFaint" android:strokeWidth="2" android:pathData="M9,1a8,8 0,1 1,0 16a8,8 0,1 1,0 -16z" />
+</vector>

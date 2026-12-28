@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.2: the list widget's round + (New task), in the accent. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp" android:height="30dp" android:viewportWidth="30" android:viewportHeight="30">
+    <path android:fillColor="@color/wAccent" android:pathData="M15,0a15,15 0,1 1,0 30a15,15 0,1 1,0 -30z" />
+    <path android:fillColor="@color/wOnAccent" android:pathData="M13.5,8h3v5.5h5.5v3h-5.5v5.5h-3v-5.5h-5.5v-3h5.5z" />
+</vector>

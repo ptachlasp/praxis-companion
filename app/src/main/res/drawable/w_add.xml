@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 0.1.2: the + widget: the List mark with a round + badge (praxis-identity ic_widget_add), in the
+     widget colours. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="@color/wMark1" android:pathData="M11,10h30a5,5 0,0 1,0 10h-30a5,5 0,0 1,0 -10z" />
+    <path android:fillColor="@color/wMark2" android:pathData="M11,23h21a5,5 0,0 1,0 10h-21a5,5 0,0 1,0 -10z" />
+    <path android:fillColor="@color/wMark3" android:pathData="M11,36h11a5,5 0,0 1,0 10h-11a5,5 0,0 1,0 -10z" />
+    <path android:fillColor="@color/wBg" android:pathData="M49,44m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0z" />
+    <path android:fillColor="@color/wAccent" android:pathData="M49,44m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0z" />
+    <path android:fillColor="@color/wOnAccent" android:pathData="M47.5,37.5h3v5h5v3h-5v5h-3v-5h-5v-3h5z" />
+</vector>
